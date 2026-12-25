@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101323">
+    <title>Una sorpresa para ti ❤️</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+    <!-- PANTALLA PRINCIPAL -->
+    <main id="home" class="screen active">
+        <h1>Una sorpresa para ti ❤️</h1>
+        <p>Hay algo especial esperándote cariño...</p>
+
+        <div id="countdown">
+            <div><span id="days">00</span><small>Días</small></div>
+            <div><span id="hours">00</span><small>Horas</small></div>
+            <div><span id="minutes">00</span><small>Minutos</small></div>
+            <div><span id="seconds">00</span><small>Segundos</small></div>
+        </div>
+
+        <button id="giftButton" class="gift">
+            🎁
+        </button>
+
+        <p id="giftMessage">
+            Todavía no es hora de abrir tu regalo, mi amocito.
+        </p>
+    </main>
+
+    <!-- CARTA -->
+    <section id="letter" class="screen">
+        <h2>Una carta para ti ❤️</h2>
+        <div class="letter-content">
+            <p id="typedMessage"></p>
+        </div>
+        <button id="toGallery" hidden>Continuar ❤️</button>
+    </section>
+
+    <!-- GALERÍA -->
+    <section id="gallery" class="screen">
+        <h2>Nuestros recuerdos 📸</h2>
+        <p>Algunos de mis momentos favoritos contigo.</p>
+
+        <div class="photo-gallery">
+            <img src="Assets/Images/imagen1.jpeg" alt="Nuestro recuerdo 1">
+            <img src="Assets/Images/imagen2.jpeg" alt="Nuestro recuerdo 2">
+            <img src="Assets/Images/imagen3.jpeg" alt="Nuestro recuerdo 3">
+        </div>
+
+        <button id="toFinal">Continuar ❤️</button>
+    </section>
+
+    <!-- MENSAJE FINAL -->
+    <section id="final" class="screen">
+        <h1>¡Feliz Navidad, mi amor! 🎄</h1>
+        <p>
+            Gracias por formar parte de mi vida.
+            Espero que esta Navidad sea unica para nosotros y que pronto podamos
+            vivir una navidad juntos como una familia, te amo demasiado❤️.
+        </p>
+        <button id="toCoupon">Tengo una última sorpresa 🎁</button>
+    </section>
+
+    <!-- CUPÓN -->
+    <section id="coupon" class="screen">
+        <h2>Un regalo para nosotros ❤️</h2>
+
+        <div class="coupon">
+            <h1>VALE POR UNA CENA</h1>
+            <p>Una salida especial y unica para los dos.</p>
+            <h2>Destino: El restaurante que tú elijas.</h2>
+            <p>Incluye: Una cita, buena comida y mucho amor.</p>
+            <p>Válido para dos personas.</p>
+            <strong>Con mucho amor, para el amor de mi vida ❤️</strong>
+        </div>
+    </section>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

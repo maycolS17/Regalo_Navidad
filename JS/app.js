@@ -1,5 +1,5 @@
 
-const unlockDate = new Date("2026-12-25T00:00:00-05:00").getTime();
+const unlockDate = new Date("2026-12-23T00:00:00-05:00").getTime();
 
 const giftButton = document.getElementById("giftButton");
 const giftMessage = document.getElementById("giftMessage");
